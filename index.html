@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InstafFans - The best OnlyFans alternative platform for content creators. Better features, lower fees, and more creator freedom.">
+    <meta name="keywords" content="OnlyFans alternative, content creator platform, creator monetization, subscription platform, InstafFans">
+    <title>InstafFans - The #1 OnlyFans Alternative for Content Creators</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #ec4899;
+            --accent-color: #f59e0b;
+            --dark-color: #1f2937;
+            --light-color: #f8fafc;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="%23ffffff08" points="0,0 1000,300 1000,1000 0,700"/></svg>');
+            background-size: cover;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            height: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .comparison-table {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary-custom {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary-custom:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+        
+        .stats-section {
+            background: var(--dark-color);
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 100px 0;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .navbar {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 60px 0;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-gradient" href="#">
+                <i class="bi bi-heart-fill me-2"></i>InstafFans
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#comparison">Comparison</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-primary-custom" href="#signup">Join Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">
+                        The Best <span class="text-warning">OnlyFans Alternative</span> for Content Creators
+                    </h1>
+                    <p class="lead mb-4">
+                        Join thousands of creators who've switched to InstafFans for better earnings, lower fees, and complete creative freedom. The platform built by creators, for creators.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="#signup" class="btn btn-light btn-lg px-4">
+                            <i class="bi bi-rocket-takeoff me-2"></i>Start Creating
+                        </a>
+                        <a href="#features" class="btn btn-outline-light btn-lg px-4">
+                            <i class="bi bi-play-circle me-2"></i>Learn More
+                        </a>
+                    </div>
+                    <div class="mt-4">
+                        <small class="opacity-75">
+                            <i class="bi bi-shield-check me-2"></i>Free to join • No setup fees • 24/7 support
+                        </small>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                             alt="Content Creator Success" 
+                             class="img-fluid rounded-3 shadow-lg"
+                             style="max-width: 450px;">
+                        <div class="position-absolute top-0 start-0 bg-warning text-dark px-3 py-2 rounded-3 fw-bold">
+                            #1 Alternative
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">50K+</div>
+                    <p class="mb-0">Active Creators</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">$2M+</div>
+                    <p class="mb-0">Creator Earnings</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">5%</div>
+                    <p class="mb-0">Platform Fee Only</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">99.9%</div>
+                    <p class="mb-0">Uptime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold text-gradient mb-3">
+                        Why Choose InstafFans Over OnlyFans?
+                    </h2>
+                    <p class="lead text-muted">
+                        We've built the perfect OnlyFans alternative with everything creators need to succeed
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-piggy-bank"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Lower Fees</h4>
+                        <p class="text-muted">
+                            Keep 95% of your earnings with our industry-lowest 5% platform fee. OnlyFans takes 20% - we take much less.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Instant Payouts</h4>
+                        <p class="text-muted">
+                            Get paid instantly, not weekly. Cash out your earnings anytime with our instant payout system.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Better Privacy</h4>
+                        <p class="text-muted">
+                            Advanced privacy controls and content protection. Your content, your rules, your safety first.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-tools"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Creator Tools</h4>
+                        <p class="text-muted">
+                            Advanced analytics, automated messaging, content scheduling, and marketing tools built for creators.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Better Support</h4>
+                        <p class="text-muted">
+                            24/7 human support from people who understand creators. Real help when you need it most.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon mx-auto">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Global Reach</h4>
+                        <p class="text-muted">
+                            Access worldwide audience with multi-currency support and localized payment methods.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold text-gradient mb-3">
+                        InstafFans vs OnlyFans
+                    </h2>
+                    <p class="lead text-muted">
+                        See why creators are making the switch to the best OnlyFans alternative
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="comparison-table">
+                        <div class="table-responsive">
+                            <table class="table table-borderless m-0">
+                                <thead class="bg-primary text-white">
+                                    <tr>
+                                        <th scope="col" class="p-4">Feature</th>
+                                        <th scope="col" class="p-4 text-center">InstafFans</th>
+                                        <th scope="col" class="p-4 text-center">OnlyFans</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-bottom">
+                                        <td class="p-4 fw-semibold">Platform Fee</td>
+                                        <td class="p-4 text-center text-success fw-bold">5%</td>
+                                        <td class="p-4 text-center text-danger fw-bold">20%</td>
+                                    </tr>
+                                    <tr class="border-bottom bg-light">
+                                        <td class="p-4 fw-semibold">Payout Speed</td>
+                                        <td class="p-4 text-center text-success fw-bold">Instant</td>
+                                        <td class="p-4 text-center text-danger fw-bold">Weekly</td>
+                                    </tr>
+                                    <tr class="border-bottom">
+                                        <td class="p-4 fw-semibold">Customer Support</td>
+                                        <td class="p-4 text-center text-success fw-bold">24/7 Human</td>
+                                        <td class="p-4 text-center text-warning fw-bold">Limited</td>
+                                    </tr>
+                                    <tr class="border-bottom bg-light">
+                                        <td class="p-4 fw-semibold">Content Protection</td>
+                                        <td class="p-4 text-center text-success fw-bold">Advanced</td>
+                                        <td class="p-4 text-center text-warning fw-bold">Basic</td>
+                                    </tr>
+                                    <tr class="border-bottom">
+                                        <td class="p-4 fw-semibold">Analytics Tools</td>
+                                        <td class="p-4 text-center text-success fw-bold">Comprehensive</td>
+                                        <td class="p-4 text-center text-warning fw-bold">Basic</td>
+                                    </tr>
+                                    <tr class="bg-light">
+                                        <td class="p-4 fw-semibold">Account Verification</td>
+                                        <td class="p-4 text-center text-success fw-bold">Fast (24hrs)</td>
+                                        <td class="p-4 text-center text-danger fw-bold">Slow (3-7 days)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold text-gradient mb-3">
+                        What Creators Say
+                    </h2>
+                    <p class="lead text-muted">
+                        Join thousands of creators who've made the switch from OnlyFans
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b2b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
+                                 alt="Sarah M." class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Sarah M.</h6>
+                                <small class="text-muted">Fitness Creator</small>
+                            </div>
+                        </div>
+                        <p class="mb-3">
+                            "I've earned 40% more since switching to InstafFans. The lower fees and instant payouts are game-changers!"
+                        </p>
+                        <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
+                                 alt="Mike R." class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Mike R.</h6>
+                                <small class="text-muted">Lifestyle Creator</small>
+                            </div>
+                        </div>
+                        <p class="mb-3">
+                            "The best OnlyFans alternative hands down. Better tools, better support, and I keep more of my money."
+                        </p>
+                        <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
+                                 alt="Emma L." class="rounded-circle me-3" width="50" height="50">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Emma L.</h6>
+                                <small class="text-muted">Art Creator</small>
+                            </div>
+                        </div>
+                        <p class="mb-3">
+                            "InstafFans gave me the creative freedom I needed. No more worrying about sudden policy changes!"
+                        </p>
+                        <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold text-gradient mb-3">
+                        Simple, Creator-Friendly Pricing
+                    </h2>
+                    <p class="lead text-muted">
+                        No hidden fees, no setup costs. Just the lowest platform fee in the industry.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-5 text-center">
+                            <div class="mb-4">
+                                <span class="display-1 fw-bold text-gradient">5%</span>
+                                <p class="lead text-muted">Platform fee only</p>
+                            </div>
+                            <div class="row text-start">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Keep 95% of earnings</li>
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Instant payouts</li>
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>24/7 support</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Advanced analytics</li>
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Content protection</li>
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Marketing tools</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="mt-4">
+                                <a href="#signup" class="btn btn-primary-custom btn-lg px-5">
+                                    Start Creating Now
+                                </a>
+                                <p class="small text-muted mt-2 mb-0">Free to join • No setup fees</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="signup" class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 fw-bold mb-4">
+                        Ready to Switch to the Best OnlyFans Alternative?
+                    </h2>
+                    <p class="lead mb-5">
+                        Join 50,000+ creators earning more with InstafFans. Setup takes less than 5 minutes.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                        <a href="#" class="btn btn-light btn-lg px-5">
+                            <i class="bi bi-person-plus me-2"></i>Create Account
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-lg px-5">
+                            <i class="bi bi-chat-dots me-2"></i>Talk to Sales
+                        </a>
+                    </div>
+                    <div class="mt-5">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <i class="bi bi-shield-check display-6 mb-2"></i>
+                                <p class="mb-0">Bank-level Security</p>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="bi bi-lightning-charge display-6 mb-2"></i>
+                                <p class="mb-0">Instant Setup</p>
+                            </div>
+                            <div class="col-md-4">
+                                <i class="bi bi-headset display-6 mb-2"></i>
+                                <p class="mb-0">24/7 Support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-gradient fw-bold">
+                        <i class="bi bi-heart-fill me-2"></i>InstafFans
+                    </h5>
+                    <p class="text-muted">
+                        The creator-first platform built to help you earn more and stress less. The best OnlyFans alternative for serious creators.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold">Platform</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Features</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Security</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">API</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Contact Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Creator Guide</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Community</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">About</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Press</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Cookies</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">DMCA</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 InstafFans. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-muted mb-0">The #1 OnlyFans Alternative for Creators</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Animate numbers in stats section
+        function animateNumbers() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.textContent.replace(/[^\d]/g, ''));
+                const suffix = stat.textContent.replace(/[\d]/g, '');
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(current) + suffix;
+                }, 50);
+            });
+        }
+
+        // Trigger animation when stats section is visible
+        const statsSection = document.querySelector('.stats-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateNumbers();
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+        observer.observe(statsSection);
+    </script>
+</body>
+</html>
